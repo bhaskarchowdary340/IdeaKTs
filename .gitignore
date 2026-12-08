@@ -1,0 +1,15 @@
+# Node / Angular / Vite
+node_modules/
+dist/
+.angular/
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Misc
+.vscode/
+.idea/
+.DS_Store
